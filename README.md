@@ -1,2 +1,2 @@
 # grindghost-releases
-Instaladores do GrindGhost. Não afiliado à Valve.
+Instaladores oficiais do GrindGhost. Baixe só em grindghost.com. Não afiliado à Valve.
